@@ -15,18 +15,18 @@
 
 ---
 
-## ✨ What it alerts you about
+## What it alerts you about
 
 | Alert | When you get it |
 |---|---|
-| ⚔️ **Wars** | A war starts in your region, plus law votes and elections from *Happening now*. Each war alerts once. |
-| 📰 **Game notifications** | Says what happened: new articles from newspapers you follow, comments, replies, messages, gifts, contract offers. |
-| ⏱️ **Timers** | Training finished, energy full, supply drop, Golden Hours, auto-work ending. |
-| 🥤 **Energy drinks** | The moment you can drink again. |
+| **Wars** | A war starts in your region, plus law votes and elections from *Happening now*. Each war alerts once. |
+| **Game notifications** | Says what happened: new articles from newspapers you follow, comments, replies, messages, gifts, contract offers. |
+| **Timers** | Training finished, energy full, supply drop, Golden Hours, auto-work ending. |
+| **Energy drinks** | The moment you can drink again. |
 
 Click an alert to open the article, war or page it's about. With several game tabs open, only **one** of them alerts.
 
-## 📥 Install in 4 steps
+## Install in 4 steps
 
 ### 1. Download the zip
 
@@ -50,13 +50,13 @@ Pick the **parlamentum-notifier** folder (the one with `manifest.json` inside) a
 
 ### 4. Pin it and test
 
-Click the 🧩 puzzle icon in the toolbar, pin **Parlamentum Notifier**, click it and press **Send a test alert**. Then keep a tab open on the Parlamentum dashboard. That's it!
+Click the puzzle-piece icon in the toolbar, pin **Parlamentum Notifier**, click it and press **Send a test alert**. Then keep a tab open on the Parlamentum dashboard. That's it!
 
 <img src="docs/images/step4-popup.png" alt="The extension popup with Pause alerts, a list of recent alerts and the settings" width="420">
 
 From this popup you can see your **20 most recent alerts** (click one to open it), **pause alerts for an hour**, and choose which alerts you want.
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 <details>
 <summary><b>The test alert doesn't pop up</b></summary>
@@ -87,15 +87,15 @@ Chrome can put background tabs to sleep. In **Settings → Performance**, add `p
 That's normal for extensions installed from a folder instead of the Chrome Web Store. You can dismiss it.
 </details>
 
-## 🔒 Is it safe?
+## Is it safe?
 
 The whole source is in this repository, so you can check it yourself:
 
-- ✅ Only runs on `parlamentum.org` and can't see any other website.
-- ✅ Never reads, stores or sends your password or login token.
-- ✅ Sends nothing anywhere: no servers, no tracking. Settings and recent alerts stay in your browser.
-- ✅ Never clicks or plays for you. It only reads the page and the notification list the game already downloads.
-- ℹ️ It tells the game its tab is always visible, so the game keeps checking for updates while the tab is in the background.
+- Only runs on `parlamentum.org` and can't see any other website.
+- Never reads, stores or sends your password or login token.
+- Sends nothing anywhere: no servers, no tracking. Settings and recent alerts stay in your browser.
+- Never clicks or plays for you. It only reads the page and the notification list the game already downloads.
+- It tells the game its tab is always visible, so the game keeps checking for updates while the tab is in the background.
 
 > **Only install copies from this page.** A zip passed along by someone else could have been changed.
 
