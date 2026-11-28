@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Parlamentum Notifier",
+  "version": "1.3.1",
+  "description": "On-screen alerts for Parlamentum events (wars, law votes, training, energy, messages) while you're doing something else.",
+  "permissions": ["notifications", "storage", "alarms"],
+  "host_permissions": ["https://parlamentum.org/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://parlamentum.org/*"],
+      "js": ["page.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://parlamentum.org/*"],
+      "js": ["defaults.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Parlamentum Notifier",
+    "default_popup": "options.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

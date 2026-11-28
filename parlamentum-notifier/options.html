@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Parlamentum Notifier</title>
+<style>
+  body { margin: 0; min-width: 320px; background: #12141b; color: #e2e8f0; font: 14px/1.4 system-ui, sans-serif; }
+  main { padding: 16px; max-width: 420px; }
+  h1 { margin: 0 0 4px; font-size: 16px; color: #e8c872; letter-spacing: .04em; }
+  p.sub { margin: 0 0 14px; color: #94a3b8; font-size: 12px; }
+  h2 { margin: 16px 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: #94a3b8; }
+  label { display: flex; align-items: center; gap: 8px; padding: 4px 0; cursor: pointer; }
+  input[type=checkbox] { accent-color: #e8c872; width: 16px; height: 16px; }
+  select { background: #1c1f2a; color: inherit; border: 1px solid #3a3f50; border-radius: 6px; padding: 4px 6px; }
+  button { margin-top: 16px; width: 100%; padding: 8px; border: 1px solid #e8c872; border-radius: 8px; background: transparent; color: #e8c872; font-weight: 600; cursor: pointer; }
+  button:hover { background: rgba(232,200,114,.1); }
+  .hint { color: #94a3b8; font-size: 12px; margin-top: 10px; }
+  #pause { margin-top: 0; }
+  #historyBox { margin-top: 16px; }
+  #historyBox summary { cursor: pointer; padding: 6px 0; font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: #94a3b8; }
+  #historyBox summary:hover, #historyBox summary:focus-visible { color: #e8c872; outline: none; }
+  #historyCount { color: #e8c872; }
+  #history { list-style: none; margin: 0; padding: 0; }
+  #history li + li { border-top: 1px solid #262a37; }
+  #history a { display: block; padding: 6px 2px; color: inherit; text-decoration: none; }
+  #history a:hover, #history a:focus-visible { background: rgba(232,200,114,.08); outline: none; }
+  #history strong { display: block; font-weight: 600; color: #e2e8f0; }
+  #history span { display: block; color: #94a3b8; font-size: 12px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PARLAMENTUM NOTIFIER</h1>
+  <p class="sub">Keep a Parlamentum dashboard tab open. Alerts pop up on screen while you do other things.</p>
+
+  <button id="pause" type="button">Pause alerts for 1 hour</button>
+  <div id="pauseStatus" class="hint" role="status"></div>
+
+  <details id="historyBox">
+    <summary>Recent alerts <span id="historyCount"></span></summary>
+    <ul id="history"></ul>
+    <div id="historyEmpty" class="hint">No alerts yet.</div>
+  </details>
+
+  <h2>Settings</h2>
+  <label><input type="checkbox" id="onlyWhenAway"> Only alert when I'm not looking at the game</label>
+  <h2>Events</h2>
+  <label><input type="checkbox" id="happening"> New in "Happening now" (wars, votes, elections)</label>
+  <label><input type="checkbox" id="notifications"> Game notifications (articles, comments, gifts, …)</label>
+  <label><input type="checkbox" id="messages"> New messages</label>
+  <label><input type="checkbox" id="contracts"> New contracts</label>
+
+  <h2>Timers</h2>
+  <label><input type="checkbox" id="drinks"> Energy drinks ready again</label>
+  <div id="clocks"></div>
+
+  <h2>Background refresh</h2>
+  <label>Reload the dashboard tab every
+    <select id="refreshMinutes">
+      <option value="0">never</option>
+      <option value="2">2 min</option>
+      <option value="5">5 min</option>
+      <option value="10">10 min</option>
+      <option value="20">20 min</option>
+    </select>
+  </label>
+  <div class="hint">Only reloads when you aren't using that tab, so new wars and votes show up.</div>
+
+  <button id="test">Send a test alert</button>
+  <div id="testResult" class="hint" role="status"></div>
+  <div class="hint">No pop-up? In Windows Settings → System → Notifications, turn on notifications for your browser and turn off Do not disturb.</div>
+</main>
+<script src="defaults.js"></script>
+<script src="options.js"></script>
+</body>
+</html>
