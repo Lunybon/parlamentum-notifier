@@ -17,7 +17,7 @@
 
 ## ✨ What it alerts you about
 
-| | |
+| Alert | When you get it |
 |---|---|
 | ⚔️ **Wars** | A war starts in your region, plus law votes and elections from *Happening now*. Each war alerts once. |
 | 📰 **Game notifications** | Says what happened: new articles from newspapers you follow, comments, replies, messages, gifts, contract offers. |
